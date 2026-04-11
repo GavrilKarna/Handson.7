@@ -54,7 +54,7 @@ public class AuthController {
             return "redirect:/register";
         }
 
-        // Validasi: username belum terdaftar
+        // Validasi: username belum terdaftarr
         if (userRepository.findByUsername(registerRequest.getUsername()).isPresent()) {
             redirectAttributes.addFlashAttribute("error", "Username sudah digunakan!");
             return "redirect:/register";
